@@ -1,0 +1,27 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Airflow
+airflow.db
+airflow.cfg
+logs/
+__pycache__/
+airflow_logs
+
+# Docker
+*.log
+.env
+exports/
+postgres_data/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
